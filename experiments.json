@@ -1,0 +1,2489 @@
+{
+  "total_experiments": 354,
+  "counts_by_category": {
+    "chemistry": 108,
+    "physics": 140,
+    "biology": 85,
+    "earth_space": 21
+  },
+  "experiments": [
+    {
+      "id": 1,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "بناء الذرة",
+      "name_en": "Build an Atom"
+    },
+    {
+      "id": 2,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "بناء النواة",
+      "name_en": "Build a Nucleus"
+    },
+    {
+      "id": 3,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "النظائر والكتلة الذرية",
+      "name_en": "Isotopes and Atomic Mass"
+    },
+    {
+      "id": 4,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التفاعلات الذرية",
+      "name_en": "Atomic Interactions"
+    },
+    {
+      "id": 5,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "بناء الجزيء",
+      "name_en": "Build a Molecule"
+    },
+    {
+      "id": 6,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "أشكال الجزيئات",
+      "name_en": "Molecule Shapes"
+    },
+    {
+      "id": 7,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "أشكال الجزيئات: أساسيات",
+      "name_en": "Molecule Shapes: Basics"
+    },
+    {
+      "id": 8,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "قطبية الجزيئات",
+      "name_en": "Molecule Polarity"
+    },
+    {
+      "id": 9,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الآبار المزدوجة والروابط التساهمية",
+      "name_en": "Double Wells and Covalent Bonds"
+    },
+    {
+      "id": 10,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الجزيئات والضوء",
+      "name_en": "Molecules and Light"
+    },
+    {
+      "id": 11,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "موازنة المعادلات الكيميائية",
+      "name_en": "Balancing Chemical Equations"
+    },
+    {
+      "id": 12,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "المتفاعلات والنواتج والفائض",
+      "name_en": "Reactants, Products and Leftovers"
+    },
+    {
+      "id": 13,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التفاعلات العكسية",
+      "name_en": "Reversible Reactions"
+    },
+    {
+      "id": 14,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التفاعلات وسرعتها",
+      "name_en": "Reactions & Rates"
+    },
+    {
+      "id": 15,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "حالات المادة",
+      "name_en": "States of Matter"
+    },
+    {
+      "id": 16,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "حالات المادة: أساسيات",
+      "name_en": "States of Matter: Basics"
+    },
+    {
+      "id": 17,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "خصائص الغازات",
+      "name_en": "Gas Properties"
+    },
+    {
+      "id": 18,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "مقدمة في الغازات",
+      "name_en": "Gases Intro"
+    },
+    {
+      "id": 19,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الانتشار",
+      "name_en": "Diffusion"
+    },
+    {
+      "id": 20,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التركيز",
+      "name_en": "Concentration"
+    },
+    {
+      "id": 21,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "المولارية",
+      "name_en": "Molarity"
+    },
+    {
+      "id": 22,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "مختبر قانون بير",
+      "name_en": "Beer's Law Lab"
+    },
+    {
+      "id": 23,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التوصيلية",
+      "name_en": "Conductivity"
+    },
+    {
+      "id": 24,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الأملاح والذائبية",
+      "name_en": "Salts & Solubility"
+    },
+    {
+      "id": 25,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكثافة",
+      "name_en": "Density"
+    },
+    {
+      "id": 26,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "مقياس الرقم الهيدروجيني",
+      "name_en": "pH Scale"
+    },
+    {
+      "id": 27,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "مقياس الرقم الهيدروجيني: أساسيات",
+      "name_en": "pH Scale: Basics"
+    },
+    {
+      "id": 28,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "محاليل الأحماض والقواعد",
+      "name_en": "Acid-Base Solutions"
+    },
+    {
+      "id": 29,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التركيب الذري: تقييم إمكانية الحياة على كواكب أخرى",
+      "name_en": "Atomic Structure: Assess the Possibility of Life on Other Planets"
+    },
+    {
+      "id": 30,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الجدول الدوري للعناصر: نظّم الجدول في الوقت المناسب",
+      "name_en": "Periodic Table of Elements: Get the Table Organized in Time!"
+    },
+    {
+      "id": 31,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الروابط الأيونية والتساهمية",
+      "name_en": "Ionic and Covalent Bonds"
+    },
+    {
+      "id": 32,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الحسابات الستوكيومترية: تحديد مركب مجهول بالتحليل الوزني",
+      "name_en": "Stoichiometric Calculations: Identify a Mystery Compound Using Gravimetric Analysis"
+    },
+    {
+      "id": 33,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التغيرات الفيزيائية والكيميائية: الهروب من الكوكب العدائي",
+      "name_en": "Physical and Chemical Changes: Escape the Hostile Planet!"
+    },
+    {
+      "id": 34,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "قانون الغاز المثالي: ابنِ مقياس الحرارة الخاص بك",
+      "name_en": "Ideal Gas Law: Build Your Own Temperature Scale"
+    },
+    {
+      "id": 35,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "المسعرات الحرارية: استخدام مسعر القنبلة",
+      "name_en": "Calorimetry: Using a Bomb Calorimeter"
+    },
+    {
+      "id": 36,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الديناميكا الحرارية: قوانين الديناميكا الحرارية",
+      "name_en": "Thermodynamics: Laws of Thermodynamics"
+    },
+    {
+      "id": 37,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الأحماض والقواعد: الحموضة والقلوية في المواد اليومية",
+      "name_en": "Acids and Bases: Acidity and Alkalinity in Everyday Substances"
+    },
+    {
+      "id": 38,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "مبادئ الأحماض والقواعد: تجنّب السقوط في بحيرة حمضية",
+      "name_en": "Acids and Bases (Principles): Avoid Falling in a Lake of Acid!"
+    },
+    {
+      "id": 39,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الأحماض والقواعد المتقدمة",
+      "name_en": "Advanced Acids and Bases"
+    },
+    {
+      "id": 40,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "المعايرة: معادلة تلوث بحيرة حمضية",
+      "name_en": "Titration: Neutralize an Acid Lake Contamination"
+    },
+    {
+      "id": 41,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "حركية التفاعل: الأساسيات",
+      "name_en": "Reaction Kinetics: The Essentials"
+    },
+    {
+      "id": 42,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الاتزان الكيميائي: مبدأ لوتشاتلييه",
+      "name_en": "Chemical Equilibrium: Le Chatelier's Principle"
+    },
+    {
+      "id": 43,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تفاعلات الأكسدة والاختزال: اكتشف كيف تعمل البطاريات",
+      "name_en": "Redox Reactions: Discover How Batteries Work!"
+    },
+    {
+      "id": 44,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكيمياء الكهربائية: تسخير الطاقة الكيميائية",
+      "name_en": "Electrochemistry: Harnessing Chemical Energy"
+    },
+    {
+      "id": 45,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحضير المحاليل: من الملح إلى المحلول",
+      "name_en": "Solution Preparation: From Salt to Solution"
+    },
+    {
+      "id": 46,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "القياس الطيفي الضوئي: تحليل تركيز المحلول",
+      "name_en": "Spectrophotometry: Analyze the Concentration of a Solution"
+    },
+    {
+      "id": 47,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "كروماتوغرافيا الطبقة الرقيقة: فصل خليط ومتابعة سير التفاعل",
+      "name_en": "Thin Layer Chromatography: Separate a Mixture and Monitor a Reaction's Progress"
+    },
+    {
+      "id": 48,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التقطير: فصل خليط سائل",
+      "name_en": "Distillation: Separate a Liquid Mixture"
+    },
+    {
+      "id": 49,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "مقدمة في الكيمياء العضوية: تعرّف على المركبات العضوية",
+      "name_en": "Organic Chemistry Introduction: Learn About Organic Compounds"
+    },
+    {
+      "id": 50,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تسمية الهيدروكربونات وتمثيلها",
+      "name_en": "Hydrocarbon Nomenclature and Representations"
+    },
+    {
+      "id": 51,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "المجموعات الوظيفية والاختبارات الكيميائية الأساسية",
+      "name_en": "Functional Groups and Basic Chemical Tests"
+    },
+    {
+      "id": 52,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تسمية المركبات الأروماتية: تسمية مشتقات البنزين",
+      "name_en": "Aromatic Compound Nomenclature: Naming Benzene's Derivatives"
+    },
+    {
+      "id": 53,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكيمياء النووية: فهم العمليات داخل نواة الذرة",
+      "name_en": "Nuclear Chemistry: Understand the Processes Happening in the Atomic Nucleus"
+    },
+    {
+      "id": 54,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "السلامة في المختبر الكيميائي",
+      "name_en": "Lab Safety"
+    },
+    {
+      "id": 55,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "معايرة حمض قوي مع قاعدة قوية (HCl / NaOH)",
+      "name_en": "Strong Acid-Base Titration"
+    },
+    {
+      "id": 56,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تقدير مولارية محلول NaOH باستخدام محلول قياسي من HCl",
+      "name_en": "Determining the Molarity of NaOH Solution by a Standard Solution of HCl"
+    },
+    {
+      "id": 57,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تقدير مولارية محلول HCl باستخدام محلول قياسي من كربونات الصوديوم",
+      "name_en": "Determining the Molarity of HCl Solution by a Standard Solution of Sodium Carbonate"
+    },
+    {
+      "id": 58,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "معايرة قاعدة ضعيفة مع حمض قوي",
+      "name_en": "Titration of Weak Base and Strong Acid"
+    },
+    {
+      "id": 59,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد تركيز حمض الخليك في الخل التجاري بالمعايرة",
+      "name_en": "Determination of Acetic Acid Concentration in Commercial Vinegar by Titration"
+    },
+    {
+      "id": 60,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد تركيز حمض الستريك في المشروبات الغازية / العصير بالمعايرة",
+      "name_en": "Determination of Citric Acid Concentration in Soda / Juice by Titration"
+    },
+    {
+      "id": 61,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد تركيز حمض الكبريتيك بالمعايرة",
+      "name_en": "Determination of Sulfuric Acid Concentration by Titration"
+    },
+    {
+      "id": 62,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحليل خليط من هيدروكسيد الصوديوم وكربونات الصوديوم (معايرة واردر)",
+      "name_en": "Analysis Mixture of Sodium Hydroxide and Sodium Carbonate by Warder Titration"
+    },
+    {
+      "id": 63,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "معايرة برمنجنات البوتاسيوم",
+      "name_en": "Potassium Permanganate Titration"
+    },
+    {
+      "id": 64,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد تركيز ثيوكبريتات الصوديوم باستخدام معايرة اليود",
+      "name_en": "Determination of Sodium Thiosulfate Concentration Using Iodine Titration"
+    },
+    {
+      "id": 65,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد تركيز الكلوريدات في عينة الماء (طريقة فولهارد)",
+      "name_en": "Determination of Chlorides Concentration in Water Sample (Volhard's Method)"
+    },
+    {
+      "id": 66,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد تركيز نترات الفضة (طريقة فاجان)",
+      "name_en": "Determination of Silver Nitrate Concentration (Fajan's Method)"
+    },
+    {
+      "id": 67,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد عسر الماء عن طريق المعايرة",
+      "name_en": "Determination of Water Hardness by Titration"
+    },
+    {
+      "id": 68,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "التحليل الوزني للكبريتات",
+      "name_en": "Sulphate Gravimetric Analysis"
+    },
+    {
+      "id": 69,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تقدير عدد جزيئات ماء التبلور في البوراكس",
+      "name_en": "Determination of Water of Crystallization in Borax"
+    },
+    {
+      "id": 70,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحليل الرنين المغناطيسي النووي (NMR)",
+      "name_en": "NMR Analysis"
+    },
+    {
+      "id": 71,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحليل كروماتوغرافيا الغاز - مطيافية الكتلة (GC/MS)",
+      "name_en": "GC/MS Analysis (Pesticides in Water)"
+    },
+    {
+      "id": 72,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحليل الأشعة تحت الحمراء (IR)",
+      "name_en": "IR Analysis"
+    },
+    {
+      "id": 73,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تخليق الأسبرين",
+      "name_en": "Synthesis of Aspirin"
+    },
+    {
+      "id": 74,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحضير الباراسيتامول",
+      "name_en": "Preparation of Paracetamol"
+    },
+    {
+      "id": 75,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الأسترة (أسترة فيشر)",
+      "name_en": "Esterification (Fischer Esterification)"
+    },
+    {
+      "id": 76,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تفاعل التصبن",
+      "name_en": "Saponification Reaction"
+    },
+    {
+      "id": 77,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تفاعل ديلز - ألدر",
+      "name_en": "Diels-Alder Reaction"
+    },
+    {
+      "id": 78,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تفاعل كليزن - شميدت (تكاثف الألدول المختلط)",
+      "name_en": "Claisen-Schmidt Reaction (Mixed Aldol Condensation)"
+    },
+    {
+      "id": 79,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "أسيلة فريدل - كرافتس للأنيسول",
+      "name_en": "Friedel-Crafts Acylation of Anisole"
+    },
+    {
+      "id": 80,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "نيترة بنزوات الميثيل",
+      "name_en": "Nitration of Methyl Benzoate"
+    },
+    {
+      "id": 81,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الاستبدال المحب للإلكترون (اقتران الآزو)",
+      "name_en": "Electrophilic Substitution (Azo Coupling Reaction)"
+    },
+    {
+      "id": 82,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحضير كاشف غرينيارد",
+      "name_en": "Grignard Reagent Preparation"
+    },
+    {
+      "id": 83,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تفاعل هاليدات الألكيل (التحلل المائي للكحولات)",
+      "name_en": "Reaction of Alkyl Halides (Hydrolysis of Alcohols)"
+    },
+    {
+      "id": 84,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن مجموعة الهيدروكسيل / الكحولات",
+      "name_en": "Test for Hydroxyl Group / Alcohols"
+    },
+    {
+      "id": 85,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن مجموعة الفينول",
+      "name_en": "Phenolic Group Test"
+    },
+    {
+      "id": 86,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن الألدهيدات والكيتونات",
+      "name_en": "Test for Aldehydes and Ketones"
+    },
+    {
+      "id": 87,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن مجموعة الحمض الكربوكسيلي (حمض اللاكتيك)",
+      "name_en": "Test for Carboxylic Acid Functional Group (Lactic Acid)"
+    },
+    {
+      "id": 88,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن مجموعة الأميد",
+      "name_en": "Test for Amide Group"
+    },
+    {
+      "id": 89,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "اختبار اللهب",
+      "name_en": "Flame Test"
+    },
+    {
+      "id": 90,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "تحديد الجهد القياسي لقطب الفضة",
+      "name_en": "Determination of the Standard Electrode Potential of Silver Electrode"
+    },
+    {
+      "id": 91,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الكربونات والبيكربونات",
+      "name_en": "Test for Carbonate & Bicarbonate Radicals"
+    },
+    {
+      "id": 92,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الكبريتيد",
+      "name_en": "Test for Sulphide Radical"
+    },
+    {
+      "id": 93,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الكبريتيت",
+      "name_en": "Test for Sulphite Radical"
+    },
+    {
+      "id": 94,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الثيوكبريتات",
+      "name_en": "Test for Thiosulphate Radical"
+    },
+    {
+      "id": 95,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الكلوريد",
+      "name_en": "Test for Chloride Radical"
+    },
+    {
+      "id": 96,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق البروميد واليوديد",
+      "name_en": "Test for Bromide & Iodide Radicals"
+    },
+    {
+      "id": 97,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الكبريتات",
+      "name_en": "Test for Sulphate Radical"
+    },
+    {
+      "id": 98,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الفوسفات",
+      "name_en": "Test for Phosphate Radical"
+    },
+    {
+      "id": 99,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "سلسلة اختبارات الكشف عن الشقوق الحمضية المجهولة (1 إلى 10)",
+      "name_en": "Test for Unknown Acidic Radical (1-10)"
+    },
+    {
+      "id": 100,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الأمونيوم",
+      "name_en": "Test for Ammonium Radical"
+    },
+    {
+      "id": 101,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق البوتاسيوم",
+      "name_en": "Test for Potassium Radical"
+    },
+    {
+      "id": 102,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الفضة",
+      "name_en": "Test for Silver Radical"
+    },
+    {
+      "id": 103,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق النحاس (الكوبريك)",
+      "name_en": "Test for Cupric Radical"
+    },
+    {
+      "id": 104,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الكادميوم",
+      "name_en": "Test for Cadmium Radical"
+    },
+    {
+      "id": 105,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الألومنيوم",
+      "name_en": "Test for Aluminium Radical"
+    },
+    {
+      "id": 106,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق الكروم",
+      "name_en": "Test for Chromium Radical"
+    },
+    {
+      "id": 107,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "الكشف عن شق النيكل",
+      "name_en": "Test for Nickel Radical"
+    },
+    {
+      "id": 108,
+      "category_ar": "الكيمياء",
+      "category_en": "Chemistry",
+      "name_ar": "سلسلة اختبارات الكشف عن الشقوق القاعدية المجهولة (1 إلى 13)",
+      "name_en": "Test for Unknown Basic Radical (1-13)"
+    },
+    {
+      "id": 109,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "القوى والحركة: أساسيات",
+      "name_en": "Forces and Motion: Basics"
+    },
+    {
+      "id": 110,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "القوى والحركة",
+      "name_en": "Forces and Motion"
+    },
+    {
+      "id": 111,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الاحتكاك",
+      "name_en": "Friction"
+    },
+    {
+      "id": 112,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المنحدر: القوى والحركة",
+      "name_en": "The Ramp / Ramp: Forces and Motion"
+    },
+    {
+      "id": 113,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "جمع المتجهات",
+      "name_en": "Vector Addition"
+    },
+    {
+      "id": 114,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "حركة المقذوفات",
+      "name_en": "Projectile Motion"
+    },
+    {
+      "id": 115,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر التصادم",
+      "name_en": "Collision Lab"
+    },
+    {
+      "id": 116,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر البندول",
+      "name_en": "Pendulum Lab"
+    },
+    {
+      "id": 117,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مبدأ الاتزان",
+      "name_en": "Balancing Act"
+    },
+    {
+      "id": 118,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "عزم الدوران",
+      "name_en": "Torque"
+    },
+    {
+      "id": 119,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون هوك",
+      "name_en": "Hooke's Law"
+    },
+    {
+      "id": 120,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الكتل والنوابض",
+      "name_en": "Masses and Springs"
+    },
+    {
+      "id": 121,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الكتل والنوابض: أساسيات",
+      "name_en": "Masses and Springs: Basics"
+    },
+    {
+      "id": 122,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الطفو",
+      "name_en": "Buoyancy"
+    },
+    {
+      "id": 123,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الطفو: أساسيات",
+      "name_en": "Buoyancy: Basics"
+    },
+    {
+      "id": 124,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "البالونات والطفو",
+      "name_en": "Balloons & Buoyancy"
+    },
+    {
+      "id": 125,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تحت الضغط",
+      "name_en": "Under Pressure"
+    },
+    {
+      "id": 126,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "ضغط الموائع وتدفقها",
+      "name_en": "Fluid Pressure and Flow"
+    },
+    {
+      "id": 127,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "متنزه التزلج للطاقة",
+      "name_en": "Energy Skate Park"
+    },
+    {
+      "id": 128,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "متنزه التزلج للطاقة: أساسيات",
+      "name_en": "Energy Skate Park: Basics"
+    },
+    {
+      "id": 129,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "أشكال الطاقة وتحولاتها",
+      "name_en": "Energy Forms and Changes"
+    },
+    {
+      "id": 130,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر قوة الجاذبية",
+      "name_en": "Gravity Force Lab"
+    },
+    {
+      "id": 131,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر قوة الجاذبية: أساسيات",
+      "name_en": "Gravity Force Lab: Basics"
+    },
+    {
+      "id": 132,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "البالونات والكهرباء الساكنة",
+      "name_en": "Balloons and Static Electricity"
+    },
+    {
+      "id": 133,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "جون ترافولتاج",
+      "name_en": "John Travoltage"
+    },
+    {
+      "id": 134,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون كولوم",
+      "name_en": "Coulomb's Law"
+    },
+    {
+      "id": 135,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الشحنات والمجالات",
+      "name_en": "Charges and Fields"
+    },
+    {
+      "id": 136,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "هوكي المجال الكهربائي",
+      "name_en": "Electric Field Hockey"
+    },
+    {
+      "id": 137,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون أوم",
+      "name_en": "Ohm's Law"
+    },
+    {
+      "id": 138,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المقاومة في سلك",
+      "name_en": "Resistance in a Wire"
+    },
+    {
+      "id": 139,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "جهد البطارية",
+      "name_en": "Battery Voltage"
+    },
+    {
+      "id": 140,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "دائرة البطارية والمقاوم",
+      "name_en": "Battery-Resistor Circuit"
+    },
+    {
+      "id": 141,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مجموعة بناء الدوائر: التيار المستمر",
+      "name_en": "Circuit Construction Kit: DC"
+    },
+    {
+      "id": 142,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مجموعة بناء الدوائر: التيار المستمر (مختبر افتراضي)",
+      "name_en": "Circuit Construction Kit: DC - Virtual Lab"
+    },
+    {
+      "id": 143,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مجموعة بناء الدوائر: التيار المتردد",
+      "name_en": "Circuit Construction Kit: AC"
+    },
+    {
+      "id": 144,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مجموعة بناء الدوائر: التيار المتردد (مختبر افتراضي)",
+      "name_en": "Circuit Construction Kit: AC - Virtual Lab"
+    },
+    {
+      "id": 145,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر المكثف",
+      "name_en": "Capacitor Lab"
+    },
+    {
+      "id": 146,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر المكثف: أساسيات",
+      "name_en": "Capacitor Lab: Basics"
+    },
+    {
+      "id": 147,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المغناطيس والبوصلة",
+      "name_en": "Magnet and Compass"
+    },
+    {
+      "id": 148,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المغانط والمغانط الكهربائية",
+      "name_en": "Magnets and Electromagnets"
+    },
+    {
+      "id": 149,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون فاراداي",
+      "name_en": "Faraday's Law"
+    },
+    {
+      "id": 150,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر فاراداي الكهرومغناطيسي",
+      "name_en": "Faraday's Electromagnetic Lab"
+    },
+    {
+      "id": 151,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المولد الكهربائي",
+      "name_en": "Generator"
+    },
+    {
+      "id": 152,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الموجات الراديوية والمجالات الكهرومغناطيسية",
+      "name_en": "Radio Waves & Electromagnetic Fields"
+    },
+    {
+      "id": 153,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "موجة على وتر",
+      "name_en": "Wave on a String"
+    },
+    {
+      "id": 154,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مقدمة في الموجات",
+      "name_en": "Waves Intro"
+    },
+    {
+      "id": 155,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تداخل الموجات",
+      "name_en": "Wave Interference"
+    },
+    {
+      "id": 156,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "فورييه: تكوين الموجات",
+      "name_en": "Fourier: Making Waves"
+    },
+    {
+      "id": 157,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الأنماط الطبيعية",
+      "name_en": "Normal Modes"
+    },
+    {
+      "id": 158,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الرنين",
+      "name_en": "Resonance"
+    },
+    {
+      "id": 159,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الصوت",
+      "name_en": "Sound"
+    },
+    {
+      "id": 160,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "انكسار الضوء",
+      "name_en": "Bending Light"
+    },
+    {
+      "id": 161,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "البصريات الهندسية",
+      "name_en": "Geometric Optics"
+    },
+    {
+      "id": 162,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "البصريات الهندسية: أساسيات",
+      "name_en": "Geometric Optics: Basics"
+    },
+    {
+      "id": 163,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "رؤية الألوان",
+      "name_en": "Color Vision"
+    },
+    {
+      "id": 164,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الليزر",
+      "name_en": "Lasers"
+    },
+    {
+      "id": 165,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "التأثير الكهروضوئي",
+      "name_en": "Photoelectric Effect"
+    },
+    {
+      "id": 166,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "طيف الجسم الأسود",
+      "name_en": "Blackbody Spectrum"
+    },
+    {
+      "id": 167,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "نماذج ذرة الهيدروجين",
+      "name_en": "Models of the Hydrogen Atom"
+    },
+    {
+      "id": 168,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تشتت رذرفورد",
+      "name_en": "Rutherford Scattering"
+    },
+    {
+      "id": 169,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "أضواء النيون ومصابيح التفريغ",
+      "name_en": "Neon Lights & Other Discharge Lamps"
+    },
+    {
+      "id": 170,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "دافيسون - جيرمر: حيود الإلكترونات",
+      "name_en": "Davisson-Germer: Electron Diffraction"
+    },
+    {
+      "id": 171,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "التداخل الموجي الكمي",
+      "name_en": "Quantum Wave Interference"
+    },
+    {
+      "id": 172,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "النفق الكمي والحزم الموجية",
+      "name_en": "Quantum Tunneling and Wave Packets"
+    },
+    {
+      "id": 173,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "حالات الربط الكمي",
+      "name_en": "Quantum Bound States"
+    },
+    {
+      "id": 174,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تراكب الحالة المقيدة",
+      "name_en": "Bound State Superposition"
+    },
+    {
+      "id": 175,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "جسيم في صندوق",
+      "name_en": "Particle in a Box"
+    },
+    {
+      "id": 176,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "القياس الكمي",
+      "name_en": "Quantum Measurement"
+    },
+    {
+      "id": 177,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "رمية العملة الكمية",
+      "name_en": "Quantum Coin Toss"
+    },
+    {
+      "id": 178,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تركيب النطاق",
+      "name_en": "Band Structure"
+    },
+    {
+      "id": 179,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "أشباه الموصلات",
+      "name_en": "Semiconductors"
+    },
+    {
+      "id": 180,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "التصوير بالرنين المغناطيسي المبسط",
+      "name_en": "Simplified MRI"
+    },
+    {
+      "id": 181,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تجربة شتيرن - غيرلاخ",
+      "name_en": "Stern-Gerlach Experiment"
+    },
+    {
+      "id": 182,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "اضمحلال ألفا",
+      "name_en": "Alpha Decay"
+    },
+    {
+      "id": 183,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "اضمحلال بيتا",
+      "name_en": "Beta Decay"
+    },
+    {
+      "id": 184,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الانشطار النووي",
+      "name_en": "Nuclear Fission"
+    },
+    {
+      "id": 185,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المتجهات والكميات القياسية: توجيه رائدي فضاء في مهمة إلى المريخ",
+      "name_en": "Vectors and Scalars: Guide Two Astronauts on a Mission to Mars"
+    },
+    {
+      "id": 186,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الكينماتيكا: حركة المقذوفات",
+      "name_en": "Kinematics: Projectile Motion"
+    },
+    {
+      "id": 187,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قوانين نيوتن للحركة: فهم السلامة النشطة والسلبية في سباقات السيارات",
+      "name_en": "Newton's Laws of Motion: Understand Active and Passive Safety in Motorsports"
+    },
+    {
+      "id": 188,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "القوى ومخططات الجسم الحر: ساعد نيوتن في العثور على تفاحته",
+      "name_en": "Forces and Free-Body Diagrams: Help Newton Find His Apple!"
+    },
+    {
+      "id": 189,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الاحتكاك: هل يمكنك الفوز في لعبة شد الحبل؟",
+      "name_en": "Friction: Can You Win a Tug-of-War Game?"
+    },
+    {
+      "id": 190,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "حفظ الطاقة (مبادئ): اجعل قطار الملاهي يكمل الحلقة",
+      "name_en": "Conservation of Energy (Principles): Make the Roller Coaster Loop"
+    },
+    {
+      "id": 191,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "حفظ الزخم: تحليل تصادم سيارة",
+      "name_en": "Conservation of Momentum: Analyze a Car Crash"
+    },
+    {
+      "id": 192,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "النوابض والكتل: تعلّم كيفية رصد الزلازل وتسجيلها",
+      "name_en": "Springs and Masses: Learn How to Detect and Record Earthquakes"
+    },
+    {
+      "id": 193,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تطبيقات الطفو: الطفو والغمر",
+      "name_en": "Applications of Buoyancy: Floatation"
+    },
+    {
+      "id": 194,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مبدأ باسكال: رفع سيارة باستخدام الضغط الهيدروليكي",
+      "name_en": "Pascal's Principle: Lift a Car with Hydraulic Pressure"
+    },
+    {
+      "id": 195,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مبدأ برنولي: كيف تطير الطائرات؟",
+      "name_en": "Bernoulli's Principle: How Do Airplanes Fly?"
+    },
+    {
+      "id": 196,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "انتقال الحرارة: ساعد عالماً على البقاء في القطب الشمالي",
+      "name_en": "Heat Transfer: Help a Scientist Survive in the Arctic!"
+    },
+    {
+      "id": 197,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الكهرباء الساكنة: تسخير قوة البرق",
+      "name_en": "Electrostatics: Harness the Power of Lightning"
+    },
+    {
+      "id": 198,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون كولوم: القوى الكهروستاتيكية",
+      "name_en": "Coulomb's Law: Electrifying Electrostatic Forces"
+    },
+    {
+      "id": 199,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون أوم: ابنِ مقاومتك الكهربائية الخاصة",
+      "name_en": "Ohm's Law: Build Your Own Resistor"
+    },
+    {
+      "id": 200,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المقاومة الكهربائية: تطبيق قانون أوم على الدوائر البسيطة",
+      "name_en": "Electrical Resistance: Apply Ohm's Law to Simple Circuits"
+    },
+    {
+      "id": 201,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "التوصيل على التوالي والتوازي: أضئ منتجع التزلج",
+      "name_en": "Series and Parallel Circuits: Light Up the Ski Resort!"
+    },
+    {
+      "id": 202,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المكثفات: الشحن والتفريغ",
+      "name_en": "Capacitors: Charging and Discharging"
+    },
+    {
+      "id": 203,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المجالات المغناطيسية: تصوّر خطوط المجال المغناطيسي",
+      "name_en": "Magnetic Fields: Visualize Magnetic Field Lines"
+    },
+    {
+      "id": 204,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الحث الكهرومغناطيسي: توليد الكهرباء",
+      "name_en": "Electromagnetic Induction: Generate Electricity"
+    },
+    {
+      "id": 205,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "خصائص الموجات: اكتشف فيزياء الموجات",
+      "name_en": "Wave Properties: Discover the Physics of Waves"
+    },
+    {
+      "id": 206,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الموجات الصوتية: قياس سرعة الصوت",
+      "name_en": "Sound Waves: Measure the Speed of Sound"
+    },
+    {
+      "id": 207,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الضوء والاستقطاب: تعلّم خصائص الضوء",
+      "name_en": "Light and Polarization: Learn from Einstein the Properties of Light"
+    },
+    {
+      "id": 208,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الانعكاس والانكسار: البصريات الشعاعية",
+      "name_en": "Reflection and Refraction: Ray Optics"
+    },
+    {
+      "id": 209,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "العدسات والمرايا: تكوّن الصور",
+      "name_en": "Lenses and Mirrors: Image Formation"
+    },
+    {
+      "id": 210,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "النشاط الإشعاعي: عمر النصف والاضمحلال",
+      "name_en": "Radioactivity: Half-Life and Decay"
+    },
+    {
+      "id": 211,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "السقوط الحر",
+      "name_en": "Free Fall Simulation"
+    },
+    {
+      "id": 212,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الحركة الخطية على مسار هوائي / السطح المائل",
+      "name_en": "Linear Motion on Air Track / Inclined Plane"
+    },
+    {
+      "id": 213,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون نيوتن الثاني للحركة",
+      "name_en": "Newton's Second Law of Motion"
+    },
+    {
+      "id": 214,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "البندول القذفي (الباليستي)",
+      "name_en": "Ballistic Pendulum"
+    },
+    {
+      "id": 215,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "معامل الاحتكاك السكوني",
+      "name_en": "Static Friction Coefficient"
+    },
+    {
+      "id": 216,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قاعدة لامي (اتزان القوى)",
+      "name_en": "Lami's Rule"
+    },
+    {
+      "id": 217,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قياس الكثافة",
+      "name_en": "Density Measurement"
+    },
+    {
+      "id": 218,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "معامل يونغ لقضيب معدني",
+      "name_en": "Young's Modulus for a Metallic Beam"
+    },
+    {
+      "id": 219,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تحديد معامل اللزوجة بطريقة ستوكس",
+      "name_en": "Determination of Coefficient of Viscosity by Stokes Method"
+    },
+    {
+      "id": 220,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "البندول البسيط (تعيين عجلة الجاذبية)",
+      "name_en": "Simple Pendulum"
+    },
+    {
+      "id": 221,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الاهتزازات القسرية",
+      "name_en": "Forced Oscillations"
+    },
+    {
+      "id": 222,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "سرعة الصوت في الهواء باستخدام الأعمدة المغلقة",
+      "name_en": "Speed of Sound Using Closed Columns"
+    },
+    {
+      "id": 223,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "سرعة الصوت في الهواء باستخدام الأعمدة المفتوحة",
+      "name_en": "Speed of Sound Using Open Columns"
+    },
+    {
+      "id": 224,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "البعد البؤري للعدسة المحدبة بالقانون العام",
+      "name_en": "Focal Length of Convex Lens Using General Law"
+    },
+    {
+      "id": 225,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "انعكاس وانكسار الضوء والعدسات والمرايا",
+      "name_en": "Reflection, Refraction, Optical Lenses and Mirrors"
+    },
+    {
+      "id": 226,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "التجارب الكهروستاتيكية",
+      "name_en": "Electrostatic Demonstration"
+    },
+    {
+      "id": 227,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "راسم خطوط تساوي الجهد والمجال الكهربائي",
+      "name_en": "Equipotential and Field Mapper"
+    },
+    {
+      "id": 228,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مكثف اللوحين المتوازيين",
+      "name_en": "Parallel Plate Capacitor"
+    },
+    {
+      "id": 229,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "دائرة RC (شحن المكثف)",
+      "name_en": "RC Circuit (Charging Capacitor)"
+    },
+    {
+      "id": 230,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "دائرة RC (تفريغ المكثف)",
+      "name_en": "RC Circuit (Discharging Capacitor)"
+    },
+    {
+      "id": 231,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قياس المقاومات الأومية بالأميتر والفولتميتر",
+      "name_en": "Measurement of Ohmic Resistances Using Ammeter and Voltmeter"
+    },
+    {
+      "id": 232,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "خصائص التيار والجهد (I-V) للمقاومة غير الأومية",
+      "name_en": "Characteristics of Non-Ohmic Resistance"
+    },
+    {
+      "id": 233,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قاعدة حلقة كيرشوف",
+      "name_en": "Kirchhoff's Loop Rule"
+    },
+    {
+      "id": 234,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المعامل الحراري للمقاومة / الثرمستور",
+      "name_en": "Temperature Coefficient of Resistance / Thermistor Simulation"
+    },
+    {
+      "id": 235,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تحديد العزم المغناطيسي لقضيب مغناطيسي",
+      "name_en": "Magnetic Moment of a Bar Magnet"
+    },
+    {
+      "id": 236,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "المجال المغناطيسي لحلقة دائرية يمر بها تيار",
+      "name_en": "Magnetic Field of a Circular Loop Current"
+    },
+    {
+      "id": 237,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "القوة المغناطيسية المؤثرة على سلك يمر به تيار",
+      "name_en": "Magnetic Force on a Current-Carrying Wire"
+    },
+    {
+      "id": 238,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مختبر فاراداي للحث الكهرومغناطيسي",
+      "name_en": "Faraday's Electromagnetic Induction Lab"
+    },
+    {
+      "id": 239,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تحديد السعة والمحث المجهولين باستخدام مخططات المتجهات ودوائر التيار المتردد (RLC)",
+      "name_en": "Determination of Unknown Capacitance and Inductance Using Phasor Diagrams & AC Circuits"
+    },
+    {
+      "id": 240,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تجربة جول (المكافئ الميكانيكي للحرارة)",
+      "name_en": "Joule's Experiment (Mechanical Equivalent of Heat)"
+    },
+    {
+      "id": 241,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "الحرارة النوعية للمواد الصلبة",
+      "name_en": "Specific Heat of Solids"
+    },
+    {
+      "id": 242,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "قانون بويل للغازات",
+      "name_en": "Boyle's Law"
+    },
+    {
+      "id": 243,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "إشعاع الجسم الأسود وقانون ستيفان - بولتزمان",
+      "name_en": "Black Body Radiation and Stefan-Boltzmann Law"
+    },
+    {
+      "id": 244,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تجربة قطرة الزيت لمليكان",
+      "name_en": "Millikan Oil Drop Simulation"
+    },
+    {
+      "id": 245,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "مقياس تداخل مايكلسون",
+      "name_en": "Michelson Interferometer Simulation"
+    },
+    {
+      "id": 246,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "تأثير زيمان (مع مقياس تداخل فابري - بيرو)",
+      "name_en": "Zeeman Effect Experiment (with Fabry-Perot Etalon)"
+    },
+    {
+      "id": 247,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "انفراج شعاع الليزر",
+      "name_en": "Laser Beam Divergence Experiment"
+    },
+    {
+      "id": 248,
+      "category_ar": "الفيزياء",
+      "category_en": "Physics",
+      "name_ar": "خصائص التيار والجهد (I-V) للخلية الشمسية",
+      "name_en": "Solar Cell IV Characteristics Experiment"
+    },
+    {
+      "id": 249,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الانتخاب الطبيعي",
+      "name_en": "Natural Selection"
+    },
+    {
+      "id": 250,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "المحركات الجزيئية",
+      "name_en": "Molecular Motors"
+    },
+    {
+      "id": 251,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "شدّ الحمض النووي (DNA)",
+      "name_en": "Stretching DNA"
+    },
+    {
+      "id": 252,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "النقل عبر الغشاء",
+      "name_en": "Membrane Transport"
+    },
+    {
+      "id": 253,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "أساسيات التعبير الجيني",
+      "name_en": "Gene Expression Essentials"
+    },
+    {
+      "id": 254,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "آلة الجينات: مشغل اللاكتوز",
+      "name_en": "Gene Machine: The Lac Operon"
+    },
+    {
+      "id": 255,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "قنوات الغشاء",
+      "name_en": "Membrane Channels"
+    },
+    {
+      "id": 256,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الخلية العصبية",
+      "name_en": "Neuron"
+    },
+    {
+      "id": 257,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الأكل والتمارين الرياضية",
+      "name_en": "Eating & Exercise"
+    },
+    {
+      "id": 258,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "محاليل السكر والملح",
+      "name_en": "Sugar and Salt Solutions"
+    },
+    {
+      "id": 259,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الملقط البصري وتطبيقاته",
+      "name_en": "Optical Tweezers and Applications"
+    },
+    {
+      "id": 260,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "المجهرية: استكشاف العالم المجهري",
+      "name_en": "Microscopy: Explore the Microscopic World"
+    },
+    {
+      "id": 261,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تركيب الخلية: نظرية الخلية والعضيات الداخلية",
+      "name_en": "Cell Structure: Cell Theory and Internal Organelles"
+    },
+    {
+      "id": 262,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "التنفس الخلوي: قياس استهلاك الطاقة أثناء التمرين",
+      "name_en": "Cellular Respiration: Measuring Energy Consumption During Exercise"
+    },
+    {
+      "id": 263,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "البناء الضوئي: سلسلة نقل الإلكترون",
+      "name_en": "Photosynthesis: Electron Transport Chain"
+    },
+    {
+      "id": 264,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الانقسام المتساوي: استخدام مركب في علاج السرطان",
+      "name_en": "Mitosis: Using a Toxic Compound from the Yew Tree in Cancer Therapy"
+    },
+    {
+      "id": 265,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الانقسام المنصف: فهم كيفية توارث الصفات",
+      "name_en": "Meiosis: Understand How Traits Are Inherited"
+    },
+    {
+      "id": 266,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الغشاء الخلوي والنقل: كيف تحافظ النواقل على صحة الخلايا",
+      "name_en": "Cell Membrane and Transport: Learn How Transporters Keep Cells Healthy"
+    },
+    {
+      "id": 267,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الأسموزية والانتشار: اختيار المحلول الوريدي المناسب",
+      "name_en": "Osmosis and Diffusion: Choose the Right Solution for an Intravenous Drip"
+    },
+    {
+      "id": 268,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "حركية الإنزيمات",
+      "name_en": "Enzyme Kinetics"
+    },
+    {
+      "id": 269,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "مقدمة في الجزيئات الحيوية الكبرى في الغذاء",
+      "name_en": "Introduction to Food Macromolecules"
+    },
+    {
+      "id": 270,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تركيب الحمض النووي (DNA) ووظيفته",
+      "name_en": "DNA Structure and Function"
+    },
+    {
+      "id": 271,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تفاعل البوليميراز المتسلسل (PCR)",
+      "name_en": "Polymerase Chain Reaction (PCR)"
+    },
+    {
+      "id": 272,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الفصل الكهربائي الهلامي: فصل الأحماض النووية",
+      "name_en": "Gel Electrophoresis: Visualize and Separate Nucleic Acids"
+    },
+    {
+      "id": 273,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تقنية كريسبر - كاس (CRISPR-Cas) والتعديل الجيني",
+      "name_en": "CRISPR-Cas Applied to TGF-beta Induced EMT"
+    },
+    {
+      "id": 274,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الوراثة المندلية: من الجينات إلى الصفات",
+      "name_en": "Mendelian Inheritance: From Genes to Traits"
+    },
+    {
+      "id": 275,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "وراثة الحيوان والارتباط الجيني",
+      "name_en": "Animal Genetics"
+    },
+    {
+      "id": 276,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "التطور: الشجرة التصنيفية للحياة",
+      "name_en": "Evolution: Taxonomic Tree of Life"
+    },
+    {
+      "id": 277,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "المواطن البيئية: اختيار الموطن المناسب",
+      "name_en": "Ecological Niches: Choose the Right Kalahari Desert Habitat"
+    },
+    {
+      "id": 278,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "جهد الفعل: تجربة على العصبون العملاق",
+      "name_en": "Action Potential Lab: Experiment with a Squid Neuron"
+    },
+    {
+      "id": 279,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تشريح الجهاز التنفسي: إعادة بناء الجهاز التنفسي",
+      "name_en": "Anatomy of the Respiratory System: Help Rebuild a Broken System"
+    },
+    {
+      "id": 280,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "وظيفة الجهاز القلبي الوعائي أثناء التمرين",
+      "name_en": "Cardiovascular Function During Exercise"
+    },
+    {
+      "id": 281,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الامتصاص في الأمعاء الدقيقة والغليظة",
+      "name_en": "Absorption in the Small and Large Intestines"
+    },
+    {
+      "id": 282,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الأجسام المضادة: لماذا تتنافر بعض فصائل الدم؟",
+      "name_en": "Antibodies: Why Are Some Blood Types Incompatible?"
+    },
+    {
+      "id": 283,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "مكونات الدم: الغوص في عالم خلايا الدم",
+      "name_en": "Blood Components: Dive into the Microscopic World of Blood Cells!"
+    },
+    {
+      "id": 284,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "عزل البكتيريا",
+      "name_en": "Bacterial Isolation"
+    },
+    {
+      "id": 285,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "صبغة غرام: كيف تعمل الصبغات البكتيرية؟",
+      "name_en": "Gram Stain: How Stains and Counterstains Work"
+    },
+    {
+      "id": 286,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "استخراج الحمض النووي (DNA)",
+      "name_en": "DNA Extraction Virtual Lab"
+    },
+    {
+      "id": 287,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "استخراج الحمض النووي الريبوزي (RNA)",
+      "name_en": "RNA Simulation for RNA Extraction"
+    },
+    {
+      "id": 288,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تخليق السلسلة الأولى من cDNA (النسخ العكسي)",
+      "name_en": "First Strand cDNA Synthesis"
+    },
+    {
+      "id": 289,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تفاعل البوليميراز المتسلسل التقليدي (PCR)",
+      "name_en": "Conventional PCR Virtual Lab"
+    },
+    {
+      "id": 290,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تفاعل البوليميراز المتسلسل اللحظي (Real-Time PCR)",
+      "name_en": "Real-Time PCR Test"
+    },
+    {
+      "id": 291,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الفصل الكهربائي للهلام (هلام الأغاروز)",
+      "name_en": "Agarose Gel Electrophoresis of DNA Fragments"
+    },
+    {
+      "id": 292,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "البصمة الوراثية باستخدام الفصل الكهربائي للهلام (الطب الشرعي)",
+      "name_en": "DNA Fingerprinting Using Gel Electrophoresis"
+    },
+    {
+      "id": 293,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "معرفة التتابع النيوكليوتيدي للـ DNA",
+      "name_en": "DNA Sequencing"
+    },
+    {
+      "id": 294,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الاستنساخ الجيني: عزل البلازميد والهضم الإنزيمي",
+      "name_en": "DNA Cloning: Isolation and Restriction Digestion of DNA"
+    },
+    {
+      "id": 295,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الاستنساخ الجيني: التحوّل البكتيري والفحص الأزرق والأبيض",
+      "name_en": "Cloning: Transformation & Blue-White Screening"
+    },
+    {
+      "id": 296,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "مقدمة في المجاهر الضوئية وفحص خلايا الخد",
+      "name_en": "Introduction to Microscopes"
+    },
+    {
+      "id": 297,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تقنية التخطيط البكتيري (لوحة الخط)",
+      "name_en": "Bacterial Plating Out Technique (Streak Plate Method)"
+    },
+    {
+      "id": 298,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار حساسية المضادات الحيوية (انتشار القرص)",
+      "name_en": "Antibiotic Sensitivity Test (Disc Diffusion Method)"
+    },
+    {
+      "id": 299,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار الكاتالاز للبكتيريا",
+      "name_en": "Catalase Test"
+    },
+    {
+      "id": 300,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار الأوكسيديز للبكتيريا",
+      "name_en": "Oxidase Test"
+    },
+    {
+      "id": 301,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار الإندول للبكتيريا",
+      "name_en": "Indole Test"
+    },
+    {
+      "id": 302,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار التجلط للبكتيريا",
+      "name_en": "Coagulase Test"
+    },
+    {
+      "id": 303,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار السترات للبكتيريا",
+      "name_en": "Citrate Test"
+    },
+    {
+      "id": 304,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "صبغة غرام",
+      "name_en": "Gram Stain"
+    },
+    {
+      "id": 305,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "صبغة زيل - نيلسن",
+      "name_en": "Ziehl-Neelsen Stain"
+    },
+    {
+      "id": 306,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "زراعة الخلايا الثديية الملتصقة",
+      "name_en": "Adherent Cell Culturing Using Mammalian Cell Lines"
+    },
+    {
+      "id": 307,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "زراعة وتحضير الفيروس في جنين الدجاجة",
+      "name_en": "Cultivation of Virus in Chick Embryo"
+    },
+    {
+      "id": 308,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار نشاط إنزيم الأميليز",
+      "name_en": "Amylase Test - Enzyme Activity"
+    },
+    {
+      "id": 309,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "بناء نموذج للتفاعلات المحفزة",
+      "name_en": "Building a Model for Catalytic Interactions"
+    },
+    {
+      "id": 310,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "فحص برادفورد لتقدير البروتين",
+      "name_en": "Bradford Assay"
+    },
+    {
+      "id": 311,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الفصل الكهربائي للبروتين (SDS-PAGE)",
+      "name_en": "Protein Electrophoresis (Polyacrylamide Gel)"
+    },
+    {
+      "id": 312,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الفصل الكهربائي ثنائي الأبعاد للبروتين (2D-PAGE/IEF)",
+      "name_en": "Two-Dimensional Protein Electrophoresis (Isoelectric Focusing)"
+    },
+    {
+      "id": 313,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "لطخة ويسترن",
+      "name_en": "Western Blot"
+    },
+    {
+      "id": 314,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "الفصل الكروماتوغرافي الانجذابي وعالي الكفاءة للبروتين",
+      "name_en": "Affinity & High-Performance Chromatography of Protein"
+    },
+    {
+      "id": 315,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تقدير جزيئات المناعة حسب امتصاصيتها للإنزيم (ELISA)",
+      "name_en": "Enzyme-Linked Immunosorbent Assay (ELISA)"
+    },
+    {
+      "id": 316,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "تقدير جزيئات المناعة باستخدام الجزيئات المولدة للضوء",
+      "name_en": "Immunoassay Using Chemiluminescent Molecules"
+    },
+    {
+      "id": 317,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "فحص إليسبوت",
+      "name_en": "ELISpot Assay"
+    },
+    {
+      "id": 318,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "إنتاج الأجسام المضادة وحيدة النسيلة (الهيبريدوما)",
+      "name_en": "Monoclonal Antibody Production (Hybridoma)"
+    },
+    {
+      "id": 319,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "مقياس التدفق الخلوي: دورة الخلية",
+      "name_en": "Flow Cytometry - Cell Cycle"
+    },
+    {
+      "id": 320,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار حيوية الخلايا (XTT)",
+      "name_en": "XTT Cell Viability Assay"
+    },
+    {
+      "id": 321,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار حيوية الخلايا (LDH)",
+      "name_en": "Lactate Dehydrogenase (LDH) Assay"
+    },
+    {
+      "id": 322,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار صبغة ألامار الزرقاء",
+      "name_en": "Alamar Blue Cell Viability Assay"
+    },
+    {
+      "id": 323,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار الفوسفاتاز الحمضي لحيوية الخلايا",
+      "name_en": "In Vitro Acid Phosphatase Assay for Cell Viability"
+    },
+    {
+      "id": 324,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار امتصاص الأحمر المتعادل",
+      "name_en": "In Vitro Neutral Red Uptake Assay"
+    },
+    {
+      "id": 325,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "صبغة ثنائي أسيتات الفلوريسين (FDA/PI)",
+      "name_en": "Fluorescein Diacetate Assay (In-Vitro FDA/PI Staining)"
+    },
+    {
+      "id": 326,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار المذنب (Comet Assay) على الخلايا الثديية",
+      "name_en": "Comet Assay on Mammalian Cells"
+    },
+    {
+      "id": 327,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار السمية الجينية (γ-H2AX)",
+      "name_en": "Genotoxicity Assay"
+    },
+    {
+      "id": 328,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار الضرر التأكسدي للـ DNA (8-OHdG)",
+      "name_en": "8-OHdG Adduct Assay"
+    },
+    {
+      "id": 329,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار BrdU لتكاثر الخلايا والسمية الجينية",
+      "name_en": "BrdU Assay"
+    },
+    {
+      "id": 330,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار الانحراف الكروموسومي",
+      "name_en": "In-Vitro Chromosomal Aberration Test"
+    },
+    {
+      "id": 331,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار النوى الصغيرة (CBMN)",
+      "name_en": "In-Vitro Micronucleus Assay (CBMN Assay)"
+    },
+    {
+      "id": 332,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار الكاسباز 3 / 7 للموت الخلوي المبرمج",
+      "name_en": "In-Vitro Caspase 3 / 7 Activity Assay"
+    },
+    {
+      "id": 333,
+      "category_ar": "الأحياء",
+      "category_en": "Biology",
+      "name_ar": "اختبار ارتباط الأنيكسين الخامس ويوديد البروبيديوم",
+      "name_en": "Annexin V Binding and Propidium Iodide Uptake Assay"
+    },
+    {
+      "id": 334,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "تكتونية الصفائح",
+      "name_en": "Plate Tectonics"
+    },
+    {
+      "id": 335,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "الأنهار الجليدية",
+      "name_en": "Glaciers"
+    },
+    {
+      "id": 336,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "لعبة التأريخ الإشعاعي",
+      "name_en": "Radioactive Dating Game"
+    },
+    {
+      "id": 337,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "ظاهرة الاحتباس الحراري",
+      "name_en": "The Greenhouse Effect"
+    },
+    {
+      "id": 338,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "الجاذبية والمدارات",
+      "name_en": "Gravity and Orbits"
+    },
+    {
+      "id": 339,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "نظامي الشمسي",
+      "name_en": "My Solar System"
+    },
+    {
+      "id": 340,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "قوانين كبلر",
+      "name_en": "Kepler's Laws"
+    },
+    {
+      "id": 341,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "المركبة القمرية",
+      "name_en": "Lunar Lander"
+    },
+    {
+      "id": 342,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "تكتونية الصفائح: حدود الصفائح وتضاريس القشرة الأرضية",
+      "name_en": "Plate Tectonics: Boundaries and Crustal Features"
+    },
+    {
+      "id": 343,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "محركات تكتونية الصفائح: محاكاة تيارات الحمل الحراري في الأرض",
+      "name_en": "Drivers of Plate Tectonics: Replicate Earth's Convection Currents"
+    },
+    {
+      "id": 344,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "الغلاف الجوي للأرض وتطوره عبر الزمن",
+      "name_en": "Earth's Atmosphere"
+    },
+    {
+      "id": 345,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "تأثير الإنسان على التغير المناخي: موازنة الانبعاثات والنمو السكاني",
+      "name_en": "Human Impact on Climate Change: Balance Human Emissions and a Growing Population"
+    },
+    {
+      "id": 346,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "المناطق الحيوية: تحديد وإنشاء المناطق الحيوية الرئيسية على الأرض",
+      "name_en": "Biomes: Identify and Create the Main Biomes on Earth"
+    },
+    {
+      "id": 347,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "ديناميكيات النظام البيئي: أثر الأسمدة على دورة الفوسفور",
+      "name_en": "Ecosystem Dynamics: Assess the Effect of Fertilizers on the Phosphorus Cycle"
+    },
+    {
+      "id": 348,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "دورة النيتروجين: الموازنة بين الغذاء وحماية البيئة",
+      "name_en": "The Nitrogen Cycle: Balance Food Demands and Environmental Concerns"
+    },
+    {
+      "id": 349,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "دورة الكربون: تقليل انبعاثات الكربون",
+      "name_en": "The Carbon Cycle: Reduce Carbon Emissions"
+    },
+    {
+      "id": 350,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "معالجة مياه الصرف الصحي",
+      "name_en": "Wastewater Treatment"
+    },
+    {
+      "id": 351,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "التخثث (الإثراء الغذائي للمياه)",
+      "name_en": "Eutrophication"
+    },
+    {
+      "id": 352,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "الطاقة الشمسية: طاقة المستقبل",
+      "name_en": "Solar Energy: Powering the Future"
+    },
+    {
+      "id": 353,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "طاقة الرياح: تسخير طاقة الرياح",
+      "name_en": "Wind Energy: Harnessing the Wind"
+    },
+    {
+      "id": 354,
+      "category_ar": "علوم الأرض والبيئة والفضاء",
+      "category_en": "Earth, Environmental & Space Science",
+      "name_ar": "الكواكب الخارجية: البحث عن عوالم صالحة للحياة",
+      "name_en": "Exoplanets: Search for Habitable Worlds"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070d19" />
+  <title>SenseLab | المختبر الحسي التفاعلي</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <!-- Fixed Full-Screen Animated Space-Lab Atom Background -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <a class="skip-link" href="#mainContent">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- WCAG 2.2 AAA Live Regions: Coordinated dynamically with Blind Audio Mode -->
+  <div id="a11yAssertiveAlert" class="sr-only" role="alert" aria-live="assertive" aria-atomic="true"></div>
+  <div id="a11yPoliteStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- 1. Single-Row Balanced Top Glass Navigation Bar -->
+  <header class="top-glass-nav" role="banner">
+    <div class="brand">
+      <svg class="brand-atom-icon" viewBox="0 0 64 64" role="img" aria-label="SenseLab Atomic Logo">
+        <defs>
+          <linearGradient id="atomCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38bdf8" />
+            <stop offset="100%" stop-color="#a855f7" />
+          </linearGradient>
+        </defs>
+        <ellipse cx="32" cy="32" rx="24" ry="10" fill="none" stroke="url(#atomCyan)" stroke-width="2.4" transform="rotate(30 32 32)" />
+        <ellipse cx="32" cy="32" rx="24" ry="10" fill="none" stroke="url(#atomCyan)" stroke-width="2.4" transform="rotate(-30 32 32)" />
+        <ellipse cx="32" cy="32" rx="24" ry="10" fill="none" stroke="#38bdf8" stroke-width="2" transform="rotate(90 32 32)" opacity="0.85" />
+        <circle cx="32" cy="32" r="5.5" fill="#38bdf8" />
+        <circle cx="14" cy="22" r="2.6" fill="#34d399" />
+        <circle cx="50" cy="42" r="2.6" fill="#a855f7" />
+        <circle cx="32" cy="8" r="2.6" fill="#7dd3fc" />
+      </svg>
+      <div>
+        <h1>SenseLab</h1>
+        <small id="subTitle">المختبر الحسي التفاعلي</small>
+      </div>
+    </div>
+
+    <!-- Global 143-Experiment Curriculum Search Bar -->
+    <div class="global-search-wrap" role="search" aria-label="البحث الشامل في جميع التجارب">
+      <input type="text" id="globalSearchInput" class="global-search-input" placeholder="بحث في 143 تجربة علمية..." autocomplete="off" aria-label="بحث في 143 تجربة علمية" aria-controls="globalSearchResults" aria-expanded="false" />
+      <span class="global-search-icon" aria-hidden="true">🔍</span>
+      <div id="globalSearchResults" class="global-search-results" role="listbox" hidden></div>
+    </div>
+
+    <!-- Accessibility Controls, Controller Status & Character Pills -->
+    <div class="header-actions" role="toolbar" aria-label="أدوات التحكم والإعدادات">
+      <button type="button" class="btn btn-navy btn-compact" id="langBtn">🌐 EN</button>
+      <button type="button" class="btn btn-navy btn-compact" id="blindModeBtn" aria-pressed="false" title="وضع المكفوفين الصوتي">🎧</button>
+      <button type="button" class="btn btn-navy btn-icon" id="shortcutsBtn" aria-expanded="false" aria-controls="shortcutsBox" aria-label="دليل الاختصارات" title="دليل الاختصارات">⌨️</button>
+      <button type="button" class="btn btn-navy btn-icon" id="apiKeyBtn" aria-label="الإعدادات ومختبر يد التحكم" title="الإعدادات ومختبر يد التحكم">⚙️</button>
+
+      <span class="gamepad-badge" id="gpStatus" aria-live="polite">🎮 يد التحكم جاهزة</span>
+
+      <!-- BOTH Character Selector Pills clearly visible with bright active highlight -->
+      <div class="char-pill-group" role="group" aria-label="اختيار الشخصية العلمية">
+        <button type="button" class="char-pill active" id="pickZakiyaBtn" data-char="girl" aria-pressed="true">
+          <img id="pillImgZakiya" alt="ذكية Zakiya" />
+          <span class="char-pill-text">
+            <span id="pillNameZakiya">ذكية</span>
+            <span class="char-pill-sub">Zakiya</span>
+          </span>
+        </button>
+        <button type="button" class="char-pill" id="pickZakiBtn" data-char="boy" aria-pressed="false">
+          <img id="pillImgZaki" alt="ذكي Zaki" />
+          <span class="char-pill-text">
+            <span id="pillNameZaki">ذكي</span>
+            <span class="char-pill-sub">Zaki</span>
+          </span>
+        </button>
+        <select id="charSelect" class="sr-only" aria-label="اختيار الشخصية العلمية">
+          <option value="girl" id="optGirl">عالمة صغيرة (ذكية)</option>
+          <option value="boy" id="optBoy">عالم صغير (ذكي)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent" role="main">
+    <!-- 2. Welcome Hero Banner -->
+    <section class="hero-banner" aria-labelledby="heroTitle">
+      <div class="hero-content">
+        <h2 class="hero-title" id="heroTitle">مرحباً بك في المختبر الحسي التفاعلي | Welcome to SenseLab</h2>
+        <p class="hero-subtitle" id="heroSubtitle">143 تجربة علمية (المنهاج الأردني وكامبردج · صف 1–12) بالصوت المكاني والاهتزاز</p>
+        <div class="hero-badges">
+          <span class="status-badge cyan" id="badgeExpCount" dir="ltr">🔬 143 Experiments</span>
+          <span class="status-badge emerald" id="badgeSpatial" dir="ltr">🔊 Spatial Audio Active</span>
+          <span class="status-badge violet" id="badgeHaptics" dir="ltr">🎮 Haptic Feedback Enabled</span>
+          <span class="progress-pill" id="progressPill" aria-live="polite">🏆 المنجز: 0 / 143</span>
+        </div>
+      </div>
+      <svg class="hero-atom-graphic" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <linearGradient id="heroOrbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38bdf8" />
+            <stop offset="50%" stop-color="#818cf8" />
+            <stop offset="100%" stop-color="#a855f7" />
+          </linearGradient>
+        </defs>
+        <ellipse cx="60" cy="60" rx="48" ry="18" fill="none" stroke="url(#heroOrbGrad)" stroke-width="2.5" transform="rotate(30 60 60)" />
+        <ellipse cx="60" cy="60" rx="48" ry="18" fill="none" stroke="url(#heroOrbGrad)" stroke-width="2.5" transform="rotate(-30 60 60)" />
+        <ellipse cx="60" cy="60" rx="48" ry="18" fill="none" stroke="#34d399" stroke-width="2" transform="rotate(90 60 60)" opacity="0.75" />
+        <circle cx="60" cy="60" r="10" fill="url(#heroOrbGrad)" />
+        <circle cx="60" cy="60" r="4.5" fill="#f8fafc" />
+        <circle cx="20" cy="36" r="4" fill="#38bdf8" />
+        <circle cx="100" cy="84" r="4" fill="#a855f7" />
+        <circle cx="60" cy="12" r="4" fill="#34d399" />
+      </svg>
+    </section>
+
+    <!-- Shortcuts Drawer -->
+    <div class="shortcuts-box" id="shortcutsBox" role="region" aria-label="دليل اختصارات لوحة المفاتيح ويد التحكم"></div>
+
+    <!-- 3. 4 Science Department Cards (Clean Frameless Row matching Reference) -->
+    <section class="depts-section" aria-label="التخصصات العلمية الأربعة">
+      <div class="depts-grid" id="deptsGrid"></div>
+      <div class="dept-hint" id="deptHint" aria-live="polite" hidden></div>
+      <div class="exp-list" id="expList" role="group" aria-label="التجارب المتاحة"></div>
+    </section>
+
+    <!-- 4. Active Experiment 3D Workspace (HIDDEN until user clicks an experiment) -->
+    <section class="card" id="simCard" aria-label="منطقة المحاكاة التفاعلية" hidden></section>
+  </main>
+
+  <!-- 5. Floating Draggable AI Assistant Widget (Collapsed by default, safely above bottom bar) -->
+  <div class="floating-ai-root" id="floatingAiRoot">
+    <!-- Expanded Floating Dark Sci-Fi Glass Chat Drawer -->
+    <section class="floating-chat-drawer" id="chatPanel" role="dialog" aria-labelledby="chatName" hidden>
+      <div class="floating-chat-header">
+        <div class="floating-chat-identity">
+          <img id="chatHeaderAvatar" class="chat-header-avatar" alt="المساعد الذكي" />
+          <div class="floating-chat-title-wrap">
+            <strong id="chatName">👩‍🔬 المساعدة الذكية "ذكية"</strong>
+            <div class="floating-char-switcher" role="group" aria-label="تبديل الشخصية">
+              <button type="button" class="mini-char-btn active" id="chatPickZakiyaBtn" aria-pressed="true">ذكية</button>
+              <button type="button" class="mini-char-btn" id="chatPickZakiBtn" aria-pressed="false">ذكي</button>
+            </div>
+          </div>
+        </div>
+        <div class="floating-chat-controls">
+          <div class="visualizer mini-vis" id="audioVis" aria-hidden="true">
+            <span class="vis-bar"></span><span class="vis-bar"></span><span class="vis-bar"></span>
+          </div>
+          <button type="button" class="chat-icon-btn" id="chatMuteBtn" aria-pressed="false" aria-label="كتم أو تفعيل الصوت" title="كتم/تفعيل الصوت">🔊</button>
+          <button type="button" class="chat-icon-btn" id="chatClearBtn" aria-label="مسح المحادثة" title="مسح المحادثة">🗑️</button>
+          <button type="button" class="chat-icon-btn" id="chatCloseBtn" aria-label="تصغير المساعد الذكي" title="تصغير (Esc / O)">×</button>
+        </div>
+      </div>
+
+      <!-- Honest Arabic TTS Warning Banner (shown only when 0 ar-* voices are installed) -->
+      <div class="ar-voice-warning" id="arVoiceWarningBanner" role="status" hidden></div>
+
+      <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+      <div class="chat-input-area">
+        <button type="button" class="btn btn-light" id="voiceBtn" aria-label="التحدث بالمايكروفون" title="تحدث بالمايكروفون (M / R3)">🎤</button>
+        <input type="text" id="chatInput" placeholder="اكتب سؤالك هنا..." aria-label="اكتب سؤالك للمساعد الذكي" />
+        <button type="button" class="btn btn-gold" id="sendBtn">إرسال</button>
+      </div>
+    </section>
+
+    <!-- Collapsed Compact Draggable Circular Avatar Bubble (~60px) -->
+    <button type="button" class="floating-ai-fab" id="floatingAiFab" aria-expanded="false" aria-controls="chatPanel" aria-label="فتح المساعد الذكي">
+      <span class="fab-ring" aria-hidden="true"></span>
+      <img id="botAvatar" class="fab-avatar" alt="ذكية Zakiya" />
+      <span class="fab-tooltip" id="floatingAiTooltip" aria-hidden="true">اسألني! 👋</span>
+    </button>
+  </div>
+
+  <!-- 6. Accessible Settings Modal (API Key + Arabic Voices + Live PS4 Controller Tester) -->
+  <div class="settings-modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle" hidden>
+    <div class="settings-modal-card">
+      <div class="settings-modal-header">
+        <h2 id="settingsModalTitle">⚙️ إعدادات SenseLab والاختبار الحيّ</h2>
+        <button type="button" class="chat-icon-btn" id="settingsCloseBtn" aria-label="إغلاق الإعدادات">×</button>
+      </div>
+
+      <div class="settings-modal-body">
+        <!-- Gemini API Settings -->
+        <section class="settings-section">
+          <h3 id="settingsAiHeading">🤖 اتصال الذكاء الاصطناعي (gemini-3.5-flash-lite)</h3>
+          <label for="settingsApiKeyInput" id="settingsApiKeyLabel">مفتاح Gemini API (يُحفظ محلياً في المتصفح):</label>
+          <input type="password" id="settingsApiKeyInput" autocomplete="off" placeholder="AQ.... أو AIza..." dir="ltr" />
+          <label for="settingsWorkerUrlInput" id="settingsWorkerLabel" style="margin-top:8px;">رابط بروكسي Cloudflare Worker (اختياري):</label>
+          <input type="text" id="settingsWorkerUrlInput" autocomplete="off" placeholder="https://your-worker.workers.dev" dir="ltr" />
+          <div class="settings-btn-row">
+            <button type="button" class="btn btn-gold" id="settingsSaveAiBtn">💾 حفظ الإعدادات</button>
+            <button type="button" class="btn btn-light" id="settingsTestAiBtn">🧪 اختبر الاتصال</button>
+            <button type="button" class="btn btn-light" id="settingsClearAiBtn">🗑️ مسح المفتاح</button>
+          </div>
+          <div class="settings-inline-status" id="settingsAiStatus" aria-live="polite"></div>
+        </section>
+
+        <!-- Arabic Voices Inspector -->
+        <section class="settings-section">
+          <div class="settings-section-head">
+            <h3 id="settingsVoiceHeading">🔊 الأصوات العربية المثبّتة في المتصفح (ar-*)</h3>
+            <button type="button" class="btn btn-light" id="settingsTestVoiceBtn">▶️ اختبر الصوت العربي</button>
+          </div>
+          <div class="voice-style-bar" role="group" aria-label="اختيار نبرة الصوت">
+            <button type="button" class="voice-style-btn active" data-style="youthful" aria-pressed="true">🌟 شاب ولطيف</button>
+            <button type="button" class="voice-style-btn" data-style="playful" aria-pressed="false">👧 طفولي مرح</button>
+            <button type="button" class="voice-style-btn" data-style="calm" aria-pressed="false">🎙️ طبيعي هادئ</button>
+          </div>
+          <p class="settings-sub-note" id="settingsVoicesSummary">—</p>
+          <div class="settings-voices-list" id="settingsVoicesList"></div>
+        </section>
+
+        <!-- Live PS4 / USB Controller Tester -->
+        <section class="settings-section">
+          <div class="settings-section-head">
+            <h3 id="settingsTesterHeading">🎮 مختبر يد التحكم المباشر (USB PS4 / DualShock 4)</h3>
+            <button type="button" class="btn btn-light" id="settingsTestRumbleBtn">📳 اختبر الاهتزاز</button>
+          </div>
+          <div class="tester-pad-meta" id="testerPadMeta" dir="ltr">—</div>
+          <div class="settings-inline-status" id="settingsRumbleStatus" aria-live="polite"></div>
+          <div class="tester-btn-grid" id="testerBtnGrid"></div>
+          <div class="tester-axes" id="testerAxes"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Slim Fixed Bottom Accessibility & Controller Telemetry Bar -->
+  <footer class="bottom-telemetry-bar" role="contentinfo" aria-label="شريط الصوت المكاني والتحكم">
+    <div class="telemetry-segment">
+      <span id="spatialMeterLabel">🔊 Spatial Audio</span>
+      <div class="spatial-meter" id="spatialAudioMeter" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <span id="spatialPanReadout" dir="ltr" style="color:#7dd3fc; font-family:monospace;">CENTER</span>
+    </div>
+
+    <div class="telemetry-segment" aria-label="اختصارات يد التحكم">
+      <span class="ps-hint"><span class="ps-btn-dot ps-x">✕</span> <span id="hintX">اختيار / حفظ</span></span>
+      <span class="ps-hint"><span class="ps-btn-dot ps-o">○</span> <span id="hintO">إغلاق / مثالي</span></span>
+      <span class="ps-hint"><span class="ps-btn-dot ps-sq">□</span> <span id="hintSq">قراءة واهتزاز</span></span>
+      <span class="ps-hint"><span class="ps-btn-dot ps-tri">△</span> <span id="hintTri">المساعد الذكي</span></span>
+      <span class="ps-hint"><span class="ps-btn-dot ps-dpad">✚</span> <span id="hintDpad">تنقل</span></span>
+    </div>
+
+    <div class="telemetry-segment">
+      <span id="telemetryStatusText">قياسات الوصول الحسي · WCAG 2.2 AAA</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./ui/app.js"></script>
+</body>
+</html>

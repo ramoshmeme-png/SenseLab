@@ -1,0 +1,22 @@
+{
+  "name": "SenseLab | المختبر الحسي التفاعلي",
+  "short_name": "SenseLab",
+  "description": "SenseLab Interactive Accessible Sensory Science Lab with 143 curriculum experiments (Grades 1–12), 4K 3D models, Spatial Audio, PS4 Controller, and Haptics.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070d19",
+  "theme_color": "#070d19",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["education", "science", "accessibility"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

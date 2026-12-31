@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Soft outer volumetric indigo-cyan bloom -->
+    <radialGradient id="magAmbient" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 3D Glossy Metallic Indigo-Violet Magnet Body Gradient -->
+    <linearGradient id="magBodyGrad" x1="15%" y1="10%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="22%" stop-color="#818cf8"/>
+      <stop offset="52%" stop-color="#4f46e5"/>
+      <stop offset="82%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <!-- 3D Inner Bevel Rim Gradient -->
+    <linearGradient id="magInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <!-- Specular Glass Highlight Stroke -->
+    <linearGradient id="magSpecular" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#e0e7ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <!-- Brushed Chrome Silver-Cyan Pole Tips -->
+    <linearGradient id="poleLeft" x1="0%" y1="0%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="35%" stop-color="#7dd3fc"/>
+      <stop offset="68%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="poleRight" x1="0%" y1="0%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#f3e8ff"/>
+      <stop offset="35%" stop-color="#c084fc"/>
+      <stop offset="68%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+
+    <!-- Magnetic Field Arc Gradient -->
+    <linearGradient id="fieldArc" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <!-- Neon Glow Filters -->
+    <filter id="neonGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="5.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Volumetric ambient halo -->
+  <circle cx="120" cy="118" r="108" fill="url(#magAmbient)"/>
+
+  <!-- Outer Glowing Magnetic Field Lines (3D Flux Loops) -->
+  <g fill="none" filter="url(#neonGlow)" opacity="0.82">
+    <path d="M72 86 C36 52, 42 18, 120 18 C198 18, 204 52, 168 86" stroke="url(#fieldArc)" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M78 90 C54 62, 62 36, 120 36 C178 36, 186 62, 162 90" stroke="url(#fieldArc)" stroke-width="2.4"/>
+    <path d="M84 94 C72 74, 80 54, 120 54 C160 54, 168 74, 156 94" stroke="#7dd3fc" stroke-width="1.8" opacity="0.85"/>
+  </g>
+
+  <!-- 3D Horseshoe Magnet Group (tilted dynamically at -14 deg for studio depth) -->
+  <g transform="rotate(-12 120 132)">
+    <!-- 3D Extruded Back Depth Shadow Rim -->
+    <path d="M68 84 L68 142 C68 182, 92 208, 124 208 C156 208, 180 182, 180 142 L180 84 L152 84 L152 140 C152 162, 140 176, 124 176 C108 176, 96 162, 96 140 L96 84 Z"
+          fill="#1e1b4b" opacity="0.88" transform="translate(6, 7)"/>
+
+    <!-- Main 3D Glossy Metallic Horseshoe Body -->
+    <path d="M66 82 L66 140 C66 180, 90 206, 122 206 C154 206, 178 180, 178 140 L178 82 L150 82 L150 138 C150 160, 138 174, 122 174 C106 174, 94 160, 94 138 L94 82 Z"
+          fill="url(#magBodyGrad)" stroke="url(#magSpecular)" stroke-width="2.2" filter="url(#neonGlow)"/>
+
+    <!-- Glossy Inner Curved Specular Sheen -->
+    <path d="M75 112 L75 140 C75 174, 95 196, 122 196 C149 196, 169 174, 169 140 L169 112"
+          fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Inner Arch Depth Highlight -->
+    <path d="M94 114 L94 138 C94 160, 106 174, 122 174 C138 174, 150 160, 150 138 L150 114"
+          fill="none" stroke="rgba(165, 225, 255, 0.55)" stroke-width="1.8"/>
+
+    <!-- Left Polished Silver-Cyan Pole Tip -->
+    <rect x="65" y="72" width="30" height="36" rx="5" fill="url(#poleLeft)" stroke="#e0f2fe" stroke-width="1.8"/>
+    <rect x="69" y="75" width="7" height="30" rx="3" fill="rgba(255,255,255,0.58)"/>
+    <ellipse cx="80" cy="72" rx="15" ry="4" fill="#e0f2fe" opacity="0.88"/>
+
+    <!-- Right Polished Silver-Violet Pole Tip -->
+    <rect x="149" y="72" width="30" height="36" rx="5" fill="url(#poleRight)" stroke="#f3e8ff" stroke-width="1.8"/>
+    <rect x="153" y="75" width="7" height="30" rx="3" fill="rgba(255,255,255,0.55)"/>
+    <ellipse cx="164" cy="72" rx="15" ry="4" fill="#f3e8ff" opacity="0.88"/>
+
+    <!-- Glowing Electric Lightning Arcs & Energy Sparks Leaping Between Poles -->
+    <g filter="url(#sparkGlow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M84 74 L98 64 L109 73 L123 58 L135 70 L149 62 L160 74" stroke="#38bdf8" stroke-width="4.2" opacity="0.65"/>
+      <path d="M84 74 L98 64 L109 73 L123 58 L135 70 L149 62 L160 74" stroke="#ffffff" stroke-width="2"/>
+      <path d="M88 82 L105 88 L119 79 L136 89 L154 80" stroke="#c084fc" stroke-width="2.6" opacity="0.85"/>
+      <path d="M88 82 L105 88 L119 79 L136 89 L154 80" stroke="#ffffff" stroke-width="1.2"/>
+    </g>
+
+    <!-- Radiant Energy Orbs & Sparkle Nodes around the Poles -->
+    <g filter="url(#sparkGlow)">
+      <circle cx="123" cy="58" r="4.5" fill="#ffffff"/>
+      <circle cx="80" cy="71" r="4" fill="#7dd3fc"/>
+      <circle cx="164" cy="71" r="4" fill="#e9d5ff"/>
+      <circle cx="56" cy="58" r="2.6" fill="#7dd3fc"/>
+      <circle cx="188" cy="54" r="2.8" fill="#c084fc"/>
+      <circle cx="120" cy="36" r="3" fill="#e0f2fe"/>
+    </g>
+  </g>
+</svg>
